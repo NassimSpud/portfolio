@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090D14">
+  <meta name="description" content="Nairobi 254 — an immersive, scroll-controlled 3D journey through Nairobi's architectural landmarks.">
+  <title>Nairobi 254 — The City Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="c" aria-hidden="true"></canvas>
+
+  <header class="hud" aria-label="Nairobi 254 journey status">
+    <div class="hud__brand-wrap">
+      <span class="brand">NRB 254 <i>·</i> LINE 254</span>
+      <span class="hud__descriptor">A CINEMATIC JOURNEY THROUGH NAIROBI</span>
+    </div>
+    <div class="hud__station-wrap">
+      <span class="hud__eyebrow">LIVE ROUTE STATUS</span>
+      <span id="now" aria-live="polite">◉ KICC · NAIROBI CBD · 01/06</span>
+      <span id="next">NEXT · TIMES TOWER</span>
+    </div>
+    <div class="hud__metrics" aria-label="Journey metrics">
+      <div class="hud__metric">
+        <span class="hud__eyebrow">DISTANCE</span>
+        <span class="hud__value"><b id="km">0.0</b><small> / 8.0 KM</small></span>
+      </div>
+      <span class="hud__metric-divider" aria-hidden="true"></span>
+      <div class="hud__metric">
+        <span class="hud__eyebrow">SPEED</span>
+        <span class="hud__value"><b id="kmh">000</b><small> KM/H</small></span>
+      </div>
+    </div>
+  </header>
+
+  <main aria-label="Nairobi 254 city journey">
+    <div class="stops">
+      <article class="stop" aria-label="Stop 1: Nairobi CBD and KICC">
+        <p class="k"><span class="k__line"></span>01 / 06 · NAIROBI CBD · DEPARTURE</p>
+        <h1>Every project<br>is a journey<span class="heading-period">.</span></h1>
+        <p>Scroll to ride the line — from the heart of the CBD, through Upper Hill, to Westlands. A cinematic tour of ideas, design and digital experiences built to move people forward.</p>
+        <div class="stop__footer"><span class="stop__hint">SCROLL TO DEPART</span><span class="stop__arrow" aria-hidden="true">↓</span></div>
+      </article>
+
+      <article class="stop" aria-label="Stop 2: Times Tower">
+        <p class="k"><span class="k__line"></span>02 / 06 · NAIROBI CBD · TIMES TOWER</p>
+        <h2>Design with<br>character<span class="heading-period">.</span></h2>
+        <p>Strong identities begin with considered details. Brand, UX and UI come together in digital experiences that feel clear, distinctive and effortless to use.</p>
+        <ul class="tags"><li>UX / UI</li><li>Branding</li><li>Responsive</li></ul>
+      </article>
+
+      <article class="stop" aria-label="Stop 3: Britam Tower">
+        <p class="k"><span class="k__line"></span>03 / 06 · UPPER HILL · BRITAM TOWER</p>
+        <h2>Built to carry<br>weight<span class="heading-period">.</span></h2>
+        <p>From content systems to custom code, integrations and speed, we create strong digital foundations designed to perform under pressure.</p>
+        <ul class="tags"><li>CMS</li><li>Custom code</li><li>APIs</li></ul>
+      </article>
+
+      <article class="stop" aria-label="Stop 4: UAP Old Mutual Tower">
+        <p class="k"><span class="k__line"></span>04 / 06 · UPPER HILL · UAP OLD MUTUAL</p>
+        <h2>Seen from<br>far away<span class="heading-period">.</span></h2>
+        <p>Visibility is engineered. Technical SEO, useful content and measurement help the right people discover the right experience.</p>
+        <ul class="tags"><li>SEO</li><li>Content</li><li>Analytics</li></ul>
+      </article>
+
+      <article class="stop" aria-label="Stop 5: Global Trade Centre">
+        <p class="k"><span class="k__line"></span>05 / 06 · WESTLANDS · GLOBAL TRADE CENTRE</p>
+        <h2>Built for<br>what's next<span class="heading-period">.</span></h2>
+        <p>Flexible platforms, connected systems and performance-minded architecture make room for growth without losing clarity or control.</p>
+        <ul class="tags"><li>Architecture</li><li>Performance</li><li>Scale</li></ul>
+      </article>
+
+      <article class="stop" aria-label="Stop 6: Westlands arrival">
+        <p class="k"><span class="k__line"></span>06 / 06 · WESTLANDS · FINAL DESTINATION</p>
+        <h2>End of the line.<br>Start of yours<span class="heading-period">.</span></h2>
+        <p>Every good journey begins with a conversation. Tell us what you're imagining, and let's work out the best way to get there.</p>
+        <a class="btn" href="mailto:hello@example.com">Start a conversation <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </main>
+
+  <nav class="nav" aria-label="Journey stops">
+    <span class="nav__label">ROUTE</span>
+    <button class="skip" type="button" aria-label="Jump to the final destination">JUMP TO ARRIVAL <span aria-hidden="true">↗</span></button>
+  </nav>
+
+  <noscript>
+    <div class="noscript-note">Enable JavaScript to experience the interactive 3D journey. The station information remains available by scrolling.</div>
+  </noscript>
+</body>
+</html>
