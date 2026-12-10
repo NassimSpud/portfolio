@@ -54,8 +54,6 @@ setTimeout(() => {
 
 /* ============================================================
    PORTFOLIO INTERACTIONS
-   Navbar scroll, mobile menu, reveal-on-scroll, copy email,
-   contact form → mailto.
    ============================================================ */
 (function () {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

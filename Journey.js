@@ -604,7 +604,6 @@ window.THREE = { ...THREE, EffectComposer, RenderPass, UnrealBloomPass };
                 disposables.add(platform.material);
             });
 
-            // Pill cards — driven by window.APPS (set in script.js)
             const PROJECTS = STATIONS.map((_, i) => (window.APPS || []).find(a => a.station === i) || null);
             const projectLayer = document.createElement('div');
             projectLayer.className = 'project-layer';
@@ -682,7 +681,6 @@ window.THREE = { ...THREE, EffectComposer, RenderPass, UnrealBloomPass };
                 });
             }
 
-            // ============ CREDENTIAL HOLOGRAMS ============
             const kv = (k, v) => `<p class="r kv"><b>${k}</b><span>${v}</span></p>`;
             const chips = (...a) => `<p class="r chips">${a.map(x => `<i>${x}</i>`).join('')}</p>`;
             const note = t => `<p class="r note">${t}</p>`;
@@ -762,7 +760,6 @@ window.THREE = { ...THREE, EffectComposer, RenderPass, UnrealBloomPass };
                     c.el.inert = !on;
                 });
             }
-            // ============ END CREDENTIAL HOLOGRAMS ============
 
             // Train
             const train = new THREE.Group();

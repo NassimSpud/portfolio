@@ -399,7 +399,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 /* ============ LIVE APPLICATIONS GALLERY (PROJECTS) ============ */
 .apps-grid {
     display: grid;
-    /* Use min() to prevent overflow on very small screens */
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
     gap: 24px;
 }
@@ -417,18 +416,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .app-card__info h4 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 500; color: var(--ink); margin-bottom: 6px; }
 .app-card__info p { font-size: .88rem; line-height: 1.6; color: var(--muted); font-weight: 300; }
 
-/* ============ SERVICES (WHAT I CAN HELP YOU BUILD) ============ */
-.services-wrap {
-    margin-top: 40px;
-}
-
+/* ============ SERVICES ============ */
+.services-wrap { margin-top: 40px; }
 .services-grid {
     display: grid;
-    /* Use min() to prevent overflow on very small screens */
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     gap: 24px;
 }
-
 .service-card {
     background: var(--bg-elevated);
     border: 2px solid var(--accent);
@@ -439,64 +433,42 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     display: flex;
     flex-direction: column;
 }
-
 .service-card:hover {
     transform: translate(-4px, -4px);
     box-shadow: 12px 12px 0px var(--accent);
 }
-
 .service-badge {
-    width: 52px;
-    height: 52px;
+    width: 52px; height: 52px;
     border-radius: 50%;
     border: 2px solid var(--accent);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: flex; align-items: center; justify-content: center;
     font-family: var(--font-mono);
-    font-size: 1.1rem;
-    font-weight: 500;
-    color: var(--ink);
+    font-size: 1.1rem; font-weight: 500; color: var(--ink);
     margin-bottom: 24px;
     box-shadow: 2px 2px 0px var(--accent);
 }
-
 .service-card h3 {
     font-family: var(--font-display);
-    font-size: 1.35rem;
-    font-weight: 500;
-    color: var(--ink);
+    font-size: 1.35rem; font-weight: 500; color: var(--ink);
     margin-bottom: 8px;
 }
-
 .service-price {
     font-family: var(--font-body);
-    font-weight: 600;
-    color: var(--accent);
-    margin-bottom: 18px;
-    font-size: 0.95rem;
+    font-weight: 600; color: var(--accent);
+    margin-bottom: 18px; font-size: 0.95rem;
 }
-
 .service-card p {
-    color: var(--muted);
-    font-size: 0.92rem;
-    line-height: 1.7;
-    font-weight: 300;
-    margin-bottom: 28px;
-    flex: 1;
+    color: var(--muted); font-size: 0.92rem;
+    line-height: 1.7; font-weight: 300;
+    margin-bottom: 28px; flex: 1;
 }
-
 .service-link {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
-    color: var(--accent);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    margin-top: auto;
-    display: inline-block;
+    font-size: 0.8rem; color: var(--accent);
+    text-transform: uppercase; letter-spacing: 0.06em;
+    margin-top: auto; display: inline-block;
     transition: opacity 0.2s;
 }
-
 .service-link:hover { opacity: 0.7; }
 
 /* ============ ABOUT ============ */
@@ -786,7 +758,6 @@ body:not(.gl) .journey-hero-inner { opacity: 1 !important; transform: none !impo
         box-shadow: 6px 6px 0px rgba(200, 169, 106, 0.15); 
         padding: 24px 20px;
     }
-    /* Disable hover lift on touch devices to prevent sticky states */
     .service-card:hover { 
         transform: none; 
         box-shadow: 6px 6px 0px rgba(200, 169, 106, 0.15); 

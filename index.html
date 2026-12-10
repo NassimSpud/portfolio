@@ -7,6 +7,9 @@
     <meta name="description" content="Portfolio of Nassim Ahmed, a full-stack developer in Nairobi, Kenya building web apps, payment integrations, and internal tools with React, Next.js, Python, and PHP.">
     <meta name="theme-color" content="#1c1e21">
     <meta name="color-scheme" content="dark">
+    
+    <!-- Fixes the favicon 404 error -->
+    <link rel="icon" href="data:,">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -201,7 +204,7 @@
         </div>
     </section>
 
-    <!-- PROJECTS (LIVE APPLICATIONS ONLY) -->
+    <!-- PROJECTS (LIVE APPLICATIONS) -->
     <section class="section-padding" id="projects" style="background: var(--bg-elevated); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
         <div class="container">
             <div class="section-head reveal">
@@ -319,14 +322,16 @@
 
     <!-- SCRIPTS — order matters -->
     <script src="script.js"></script>
+    
     <script type="importmap">
     {
         "imports": {
-            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
-            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
         }
     }
     </script>
+    
     <script type="module" src="journey.js"></script>
 </body>
 </html>
