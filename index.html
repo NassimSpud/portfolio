@@ -320,9 +320,16 @@
 
     <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
-    <!-- SCRIPTS — order matters -->
-    <script src="script.js"></script>
-    
+    <!-- Fallback timer in case the 3D CDN is blocked (runs before the module) -->
+    <script>
+        setTimeout(() => {
+            if (!window.THREE) {
+                document.body.classList.add('no-gl');
+                console.warn('[Nairobi254] Three.js did not load in time. Falling back to 2D hero.');
+            }
+        }, 6000);
+    </script>
+
     <script type="importmap">
     {
         "imports": {
@@ -332,6 +339,7 @@
     }
     </script>
     
-    <script type="module" src="journey.js"></script>
+    <!-- Single Combined Script (type="module") -->
+    <script type="module" src="script.js"></script>
 </body>
 </html>
